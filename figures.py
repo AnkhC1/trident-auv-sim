@@ -1,6 +1,6 @@
 """Trident report figures (IEEE column widths, serif type to match the report body).
 Figs. 2-3 read stage_counts_seed7.json (make_data.py): the same tuned held-out evaluation as
-Fig. 4 and Section III-C. Requires Python, Matplotlib, NumPy and Graphviz dot."""
+Fig. 4 and report Section IV-D. Requires Python, Matplotlib, NumPy and Graphviz dot."""
 from pathlib import Path
 import json, subprocess
 import numpy as np
