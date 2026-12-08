@@ -1,0 +1,194 @@
+[
+ {
+  "index": 0,
+  "speed": 0.6,
+  "policy": "adaptive",
+  "label": "adaptive",
+  "correct": 0,
+  "wrong": 0,
+  "none": 400,
+  "stages": [
+   279,
+   201,
+   112,
+   0,
+   0
+  ]
+ },
+ {
+  "index": 1,
+  "speed": 0.6,
+  "policy": "deadline",
+  "label": "deadline-aware",
+  "correct": 15,
+  "wrong": 0,
+  "none": 385,
+  "stages": [
+   279,
+   279,
+   62,
+   15,
+   15
+  ]
+ },
+ {
+  "index": 2,
+  "speed": 0.6,
+  "policy": "fixed_order",
+  "label": "fixed_order (gain)",
+  "correct": 0,
+  "wrong": 0,
+  "none": 400,
+  "stages": [
+   279,
+   186,
+   102,
+   0,
+   0
+  ]
+ },
+ {
+  "index": 3,
+  "speed": 0.6,
+  "policy": "deadline_fixed",
+  "label": "deadline-aware fixed",
+  "correct": 16,
+  "wrong": 0,
+  "none": 384,
+  "stages": [
+   279,
+   279,
+   57,
+   16,
+   16
+  ]
+ },
+ {
+  "index": 4,
+  "speed": 0.6,
+  "policy": "rule_based",
+  "label": "rule_based",
+  "correct": 0,
+  "wrong": 0,
+  "none": 400,
+  "stages": [
+   279,
+   237,
+   139,
+   0,
+   0
+  ]
+ },
+ {
+  "index": 5,
+  "speed": 0.6,
+  "policy": "survey_then_inspect",
+  "label": "survey, then inspect",
+  "correct": 2,
+  "wrong": 0,
+  "none": 398,
+  "stages": [
+   279,
+   279,
+   13,
+   2,
+   2
+  ]
+ },
+ {
+  "index": 0,
+  "speed": 1.2,
+  "policy": "adaptive",
+  "label": "adaptive",
+  "correct": 39,
+  "wrong": 3,
+  "none": 358,
+  "stages": [
+   279,
+   270,
+   190,
+   39,
+   39
+  ]
+ },
+ {
+  "index": 1,
+  "speed": 1.2,
+  "policy": "deadline",
+  "label": "deadline-aware",
+  "correct": 38,
+  "wrong": 1,
+  "none": 361,
+  "stages": [
+   279,
+   279,
+   136,
+   38,
+   38
+  ]
+ },
+ {
+  "index": 2,
+  "speed": 1.2,
+  "policy": "fixed_order",
+  "label": "fixed_order (gain)",
+  "correct": 37,
+  "wrong": 3,
+  "none": 360,
+  "stages": [
+   279,
+   262,
+   176,
+   37,
+   37
+  ]
+ },
+ {
+  "index": 3,
+  "speed": 1.2,
+  "policy": "deadline_fixed",
+  "label": "deadline-aware fixed",
+  "correct": 36,
+  "wrong": 1,
+  "none": 363,
+  "stages": [
+   279,
+   279,
+   126,
+   36,
+   36
+  ]
+ },
+ {
+  "index": 4,
+  "speed": 1.2,
+  "policy": "rule_based",
+  "label": "rule_based",
+  "correct": 0,
+  "wrong": 0,
+  "none": 400,
+  "stages": [
+   279,
+   242,
+   154,
+   0,
+   0
+  ]
+ },
+ {
+  "index": 5,
+  "speed": 1.2,
+  "policy": "survey_then_inspect",
+  "label": "survey, then inspect",
+  "correct": 4,
+  "wrong": 1,
+  "none": 395,
+  "stages": [
+   279,
+   279,
+   33,
+   4,
+   4
+  ]
+ }
+]
