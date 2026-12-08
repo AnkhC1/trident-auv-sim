@@ -110,4 +110,4 @@ Adam Joseph Perillo, Dylan Sosa, Ankush Chanda, Thomas P. DeAngelis, Stony Brook
 
 If you use this code, please cite the project report:
 
-> A. J. Perillo, D. Sosa, A. Chanda, and T. P. DeAngelis, "The Trident Underwater Search and Recovery AUV," MEC 491 Final Design Project, Stony Brook Univ., Stony Brook, NY, USA, Dec. 2026.
+> A. Chanda, T. P. DeAngelis, A. J. Perillo, and D. Sosa, "The Trident Underwater Search and Recovery AUV," MEC 491 Final Design Project, Stony Brook Univ., Stony Brook, NY, USA, Dec. 2026.
